@@ -2,9 +2,16 @@ const display = document.getElementById("display");
 
 // Add numbers and operators
 function appendValue(value) {
-    display.value += value;
+    if (value === "×") {
+        display.value += "*";
+    } 
+    else if (value === "÷") {
+        display.value += "/";
+    } 
+    else {
+        display.value += value;
+    }
 }
-
 // Clear display
 function clearDisplay() {
     display.value = "";
